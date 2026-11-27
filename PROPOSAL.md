@@ -7,9 +7,9 @@
 
 | Name | Matrikelnummer | Responsibility |
 | :--- | :--- | :--- |
-| Alex Guritenco | [k12442288] | K8s cluster setup (`kind`/`minikube`), Falco Helm deployment (`modern_ebpf`), repo & docs |
+| Alex Guritenco | k12442288 | K8s cluster setup (`kind`/`minikube`), Falco Helm deployment (`modern_ebpf`), repo & docs |
 | [Student 2 Name] | [kXXXXXXX] | Custom Falco rules (`sleep infinity`, interactive shells, sensitive file access) & tuning |
-| [Student 3 Name] | [kXXXXXXX] | Observability (Falcosidekick UI, Prometheus & Grafana) & automated pod isolation PoC |
+| Jakob Wögerbauer | k12206725 | Observability (Falcosidekick UI, Prometheus & Grafana) & automated pod isolation PoC |
 | [Student 4 Name] | [kXXXXXXX] | Automated attack simulation suite, CPU/memory overhead benchmarks & demo runner |
 
 ---
