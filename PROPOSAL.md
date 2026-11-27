@@ -10,7 +10,7 @@
 | Alex Guritenco | k12442288 | K8s cluster setup (`kind`/`minikube`), Falco Helm deployment (`modern_ebpf`), repo & docs |
 | Julian Leeb | k12209520 | Custom Falco rules (`sleep infinity`, interactive shells, sensitive file access) & tuning |
 | Jakob Wögerbauer | k12206725 | Observability (Falcosidekick UI, Prometheus & Grafana) & automated pod isolation PoC |
-| [Student 4 Name] | [kXXXXXXX] | Automated attack simulation suite, CPU/memory overhead benchmarks & demo runner |
+| Filip Kania | k12434028 | Automated attack simulation suite, CPU/memory overhead benchmarks & demo runner |
 
 ---
 
