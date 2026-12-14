@@ -1,0 +1,13 @@
+customRules:
+  falco_rule.yaml: |-
+    - rule: sleep_infinity
+      desc: detect sleep infinity
+      condition: >
+        (evt.type in (execve, execveat)) 
+        and container.id != host 
+        and evt.failed = false
+        and proc.name = sleep
+        and proc.args = infinity
+      output:
+        "Process detected: %proc.name, arguments: %proc.args in %container.id"
+      priority: WARNING
